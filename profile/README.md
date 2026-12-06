@@ -52,3 +52,5 @@ Proyecto desarrollado por el **Grupo 3** para el curso *Soluciones Web y Aplicac
 - Robles Cisneros, Dominik André
 - Zabaleta Espinoza, Jesús Orlando
 
+Organización administrada por [@mila266](https://github.com/mila266).
+
